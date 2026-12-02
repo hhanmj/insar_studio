@@ -1,3 +1,15 @@
+> [!IMPORTANT]
+> **项目已正式更名升级并迁往新仓库 👉 [hhanmj/EOStage](https://github.com/hhanmj/EOStage)**
+>
+> 本仓库为早期 Python 2.x 历史归档版本。全新基于 **Rust + Tauri** 重构的跨平台版本（支持 Windows & macOS，集成 60+ 地球观测数据源、历史影像与 GeoAgent）已迁至新仓库继续开发与发布：
+> - **新仓库主页**：[https://github.com/hhanmj/EOStage](https://github.com/hhanmj/EOStage)
+> - **最新发行版下载**：[EOStage v0.1.0-beta.1](https://github.com/hhanmj/EOStage/releases/tag/v0.1.0-beta.1)
+> - **官方网站**：[https://eostage.org](https://eostage.org)
+>
+> *(This repository is the archived Python 2.x baseline. Active development has moved to **[hhanmj/EOStage](https://github.com/hhanmj/EOStage)** — download **[v0.1.0-beta.1](https://github.com/hhanmj/EOStage/releases/tag/v0.1.0-beta.1)**.)*
+
+---
+
 # InSAR Studio
 
 ![Release](https://img.shields.io/github/v/release/hhanmj/insar_studio?sort=semver)
